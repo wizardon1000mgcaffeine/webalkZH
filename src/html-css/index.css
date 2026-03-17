@@ -12,3 +12,12 @@ html {
 #employee-container {
     width: 100%;
 }
+header {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
